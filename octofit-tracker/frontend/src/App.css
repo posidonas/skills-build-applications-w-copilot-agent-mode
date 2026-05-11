@@ -1,0 +1,85 @@
+.App {
+  text-align: center;
+  background-color: #e3f2fd; /* Light blue background */
+  color: #0d47a1; /* Dark blue text */
+  min-height: 100vh;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #bbdefb; /* Lighter blue for header */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: #0d47a1;
+}
+
+.App-link {
+  color: #1976d2; /* Blue links */
+}
+
+/* Navigation menu */
+.navbar {
+  background-color: #bbdefb !important; /* Light blue nav */
+}
+
+.navbar-brand, .nav-link {
+  color: #0d47a1 !important;
+}
+
+.navbar-brand:hover, .nav-link:hover {
+  color: #1976d2 !important;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #1976d2; /* Blue headings */
+}
+
+/* Buttons */
+.btn {
+  background-color: #2196f3; /* Blue buttons */
+  color: white;
+  border: none;
+}
+
+.btn:hover {
+  background-color: #1976d2;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #1976d2;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #bbdefb;
+  color: #0d47a1;
+}
+
+/* Logo */
+.logo {
+  height: 30px;
+  margin-right: 10px;
+}
